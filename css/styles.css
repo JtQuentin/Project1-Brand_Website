@@ -1,0 +1,111 @@
+.container {
+    font-family: Georgia, serif;
+    width: 960px;
+    margin: 0 auto;
+    background-color: #D3D3D3;
+}
+
+h1,
+.center,
+footer {
+    text-align: center;
+}
+
+.home_img {
+    width: 480px;
+    height: 300px;
+    float: left;
+}
+
+h2, p, form {
+    padding: 15px;
+}
+
+nav, p {
+    font-size: 20px;
+}
+
+nav {
+    width: 960px;
+    height: 70px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    vertical-align: middle;
+}
+
+li a {
+    display: block;
+    text-decoration: none;
+    padding: 15px;
+    color: black;
+}
+
+nav li {
+    position: relative;
+}
+
+nav li ul {
+    position: absolute;
+    visibility: hidden;
+    opacity: 0;
+    background-color: #FFFFFF;
+}
+
+nav li:hover ul {
+    visibility: visible;
+    opacity: 1;
+}
+
+nav li ul li {
+    float: none;
+    width: 100%;
+}
+
+nav li ul li a {
+    padding: 10px 15px;
+    white-space: nowrap;
+    border-bottom: 1px solid #F0F0F0;
+}
+
+nav li ul li:last-child a {
+    border-bottom: none;
+}
+
+nav li:hover>a {
+    background-color: #F0F0F0;
+}
+
+.logo:hover {
+    opacity: 0.5;
+}
+
+table {
+  width: 50%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+
+thead {
+  background-color: #F0F0F0;
+  font-weight: bold;
+}
